@@ -1,4 +1,4 @@
-persistence:
+persistence: 
   retain: false
   storageClass: standard
 observability:
