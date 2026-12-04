@@ -1,4 +1,4 @@
-apiVersion: v2 
+apiVersion: v2
 name: reliability-platform
 description: Simulation-first Kubernetes maintenance and AIOps API with its durable worker
 type: application
