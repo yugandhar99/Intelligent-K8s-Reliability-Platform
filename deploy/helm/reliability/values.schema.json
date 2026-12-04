@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft-07/schema#",
-  "type": "object",
+  "type": "object", 
   "additionalProperties": false,
   "required": ["replicaCount", "image", "persistence", "resources", "service", "networkPolicy",
                "podDisruptionBudget", "configReader", "observability", "existingOperatorSecret"],
