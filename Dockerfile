@@ -2,7 +2,7 @@ FROM python:3.12-slim-trixie@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65
 
 # Pin the Debian security fix for CVE-2026-85091 and CVE-2026-27171.
 RUN apt-get update && \
-    apt-get install --yes --no-install-recommends zlib1g=1:1.3.dfsg+really1.3.1-1+deb13u1 libzstd1 libc6 libc-bin && \
+    apt-get install --yes --no-install-recommends zlib1g=1:1.3.dfsg+really1.3.1-1+deb13u1 libzstd1 libc6 libc-bin libssl3t64 openssl openssl-provider-legacy && \
     rm -rf /var/lib/apt/lists/*
 
 FROM base AS dependencies
