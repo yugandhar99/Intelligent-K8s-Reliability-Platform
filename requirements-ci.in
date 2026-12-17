@@ -1,4 +1,4 @@
 -r requirements.txt
 ruff==0.17.5
 pip-audit==2.10.1
-filelock>=4.3.0
+filelock>=4.5.3
